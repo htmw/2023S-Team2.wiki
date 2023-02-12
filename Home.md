@@ -22,7 +22,7 @@ Our detection system will be trained by a unique dataset for depression faces fr
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2023S-Team2/blob/main/Team%20Members/artem.jpg" height="300" width="225"><br>Artem Kolmogorov><br>(<a href="mailto:ak71778n@pace.edu">ak71778n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2023S-Team2/blob/main/Team%20Members/artem.jpg" height="300" width="225"><br>Artem Kolmogorov<br>(<a href="mailto:ak71778n@pace.edu">ak71778n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2023S-Team2/blob/main/Team%20Members/wongbo.jpeg" height="300" width="225"><br>Wangbo Gu <br>(<a href="mailto:wg10154n@pace.edu">wg10154n@pace.edu</a>)</td>
 <td align="center" valign="center">
