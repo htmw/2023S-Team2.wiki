@@ -108,6 +108,7 @@ back end. Here, we have used the Django framework.
 ## Retrospectives
 ## Team Work Agreement
 https://github.com/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx
+https://github.com/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf
 
 
 ### Sprint 2
