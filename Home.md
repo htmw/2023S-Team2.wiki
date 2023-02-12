@@ -1,6 +1,8 @@
 # Bug-Terminator Wiki
 <img src="https://github.com/htmw/2023S-Team2/blob/main/StressOut(Logo).png?raw=true">
+
 ***
+
 
 
 # Project Description
@@ -32,6 +34,8 @@ Our detection system will be trained by a unique dataset for depression faces fr
   </tr>
 </tbody>
 </table>
+
+***
 
 
 # Project Design 
@@ -98,4 +102,9 @@ back end. Here, we have used the Django framework.
 ***
 
  # CS691 Deliverables
-  ## Presentations (Sprint Reviews)
+ ##  Presentations (Sprint Reviews)
+### Sprint 1
+### Sprint 2
+### Sprint 3
+### Sprint 4
+### Sprint 5
