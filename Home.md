@@ -6,7 +6,7 @@
 ***
 
 ## Team Members
-<img src="images/myimage.jpg">
+<img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Team%20Members/Amit%20Bhayal.jpeg" height="300" width="225">
 
 
 [Omkar Shitole]
