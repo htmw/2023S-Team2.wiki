@@ -14,7 +14,7 @@ Our detection system will be trained by a unique dataset for depression faces fr
   <tbody>
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Team%20Members/Amit%20Bhayal.jpeg" height="300" width="225"><br>Amit Bhayal<br>(<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2023S-Team2/blob/main/Team%20Members/shivani.JPG" height="300" width="225"><br>Shivani Chavan<br>(<a href="mailto:shivani.chavan@pace.edu">shivani.chavan@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Team%20Members/Ankush%20Rajesh%20Gurhani.jpeg" height="300" width="225"><br>Ankush Gurhani<br>(<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
     <td align="center" valign="center">
