@@ -43,6 +43,12 @@ Our detection system will be trained by a unique dataset for depression faces fr
 # Project Design 
 In this system, Naive Bayes is used for the quiz. CNN and a unique dataset for Depression faces will be created for Image & Video. This system detects the type of depression and recommends that nearby
 clinics consult a psychiatrist.
+Humans have a stronger sense of emotions and feelings, which can be
+combined with technology to create useful tools. This depression
+detection system is extremely useful in facilitating depression selfevaluation
+and improving diagnostic accuracy. In addition, for 1 minute,
+the user must say something about themselves, and their facial
+emotion will be detected.
 The programming language used in this system is Python. React js, Html, CSS,
 and JavaScript are used on the front end, and MySQL is used on the
 back end. Here, we have used the Django framework.
