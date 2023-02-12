@@ -18,7 +18,7 @@ Our detection system will be trained by a unique dataset for depression faces fr
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2023S-Team2/blob/main/Team%20Members/omkar.jfif" height="300" width="225"><br>Omkar Shitole<br>(<a href="mailto:os33654n@pace.edu">os33654n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2023S-Team2/blob/main/Team%20Members/yu.jpeg" height="300" width="225"><br>Yuxiang Liu <br>(<a href="mailto:yl26417p@pace.edu">yl26417p@pace.edu</a>)</td>
+<img src="https://github.com/htmw/2023S-Team2/blob/main/Team%20Members/yu.jpeg" height="300" width="300"><br>Yuxiang Liu <br>(<a href="mailto:yl26417p@pace.edu">yl26417p@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center">
