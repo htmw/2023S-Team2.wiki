@@ -104,6 +104,11 @@ back end. Here, we have used the Django framework.
  # CS691 Deliverables
  ##  Presentations (Sprint Reviews)
 ### Sprint 1
+## Sprint Burnout Chart and Complete Tasks
+## Retrospectives
+## Team Work Agreement
+
+
 ### Sprint 2
 ### Sprint 3
 ### Sprint 4
