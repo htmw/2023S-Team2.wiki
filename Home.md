@@ -107,7 +107,7 @@ back end. Here, we have used the Django framework.
 ## Sprint Burnout Chart and Complete Tasks
 ## Retrospectives
 ## Team Work Agreement
-<src:"Documents/Team Agreement.docx">
+https://github.com/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx
 
 
 ### Sprint 2
