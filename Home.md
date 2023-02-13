@@ -113,7 +113,9 @@ back end. Here, we have used the Django framework.
  ##  Presentations (Sprint Reviews)
 ### Sprint 1
 ## Sprint Burnout Chart and Complete Tasks
-https://github.com/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf
+
+<a href="/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf">Burnout Chart and Completed Tasks</a>
+
 ## Retrospectives
 ## Team Work Agreement
 <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as PDF</a> **|** <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx">Team Working Agreement as World Document</a>
