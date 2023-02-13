@@ -116,10 +116,8 @@ back end. Here, we have used the Django framework.
 https://github.com/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf
 ## Retrospectives
 ## Team Work Agreement
-<a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as PDF</a>
+<a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as PDF</a> **|** <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx">Team Working Agreement as World Document</a>
 
-https://github.com/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx
-https://github.com/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf
 
 
 ### Sprint 2
