@@ -114,12 +114,11 @@ back end. Here, we have used the Django framework.
 
  # CS691 Deliverables
  ##  Presentations (Sprint Reviews)
+
+1.<a href="">Watch Deliverable 1 Presentation Video</a>
+  <br>1a. <a href="">View Deliverable 1 Presentation Slides as PDF</a>
+  <br>1b. <a id="user-content-raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
        
-<a href="">1. Watch Deliverable 1 Presentation Video</a>
-
-  <a href="">1a. View Deliverable 1 Presentation Slides as PDF</a>
-
-  <a href="">1b. Download  Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
 ## Sprint Burnout Chart and Complete Tasks
