@@ -123,7 +123,7 @@ back end. Here, we have used the Django framework.
 
 ## Sprint Burnout Chart and Complete Tasks
 
-<a href="/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf">1. Sprint 1 Completed Tasks</a>
+1.<a href="/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf"> Sprint 1 Completed Tasks</a>
 
 ## Retrospectives
 ## Team Work Agreement
