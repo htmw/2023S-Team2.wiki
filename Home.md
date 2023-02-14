@@ -126,7 +126,7 @@ back end. Here, we have used the Django framework.
 ## Additional Project Artifacts
 ### Product Personas
 
-<a href="">Persona 1</a>
+<a href="/htmw/2023S-Team2/blob/main/Personas/persona1.pdf">Persona 1</a>
 
 <a href="">Persona 2</a>
 
