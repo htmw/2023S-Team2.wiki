@@ -114,7 +114,14 @@ back end. Here, we have used the Django framework.
 
  # CS691 Deliverables
  ##  Presentations (Sprint Reviews)
-### Sprint 1
+       
+<a href="">1. Watch Deliverable 1 Presentation Video</a>
+
+  <a href="">1a. View Deliverable 1 Presentation Slides as PDF</a>
+
+  <a href="">1b. Download  Deliverable 1 Presentation Slides as PowerPoint</a>
+
+
 ## Sprint Burnout Chart and Complete Tasks
 
 <a href="/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf">1. Sprint 1 Completed Tasks</a>
