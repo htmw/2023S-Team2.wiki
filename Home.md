@@ -117,7 +117,7 @@ back end. Here, we have used the Django framework.
 
 1.<a href="">Watch Deliverable 1 Presentation Video</a>
   <br>1a. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pdf">View Deliverable 1 Presentation Slides as PDF</a>
-  <br>1b. <a id="user-content-raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+  <br>1b. <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).key">Download Deliverable 1 Presentation Slides as PowerPoint</a>
        
 
 
