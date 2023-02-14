@@ -128,7 +128,7 @@ back end. Here, we have used the Django framework.
 
 <a href="/htmw/2023S-Team2/blob/main/Personas/persona1.pdf">Persona 1</a>
 
-<a href="">Persona 2</a>
+<a href="/htmw/2023S-Team2/blob/main/Personas/persona2.pdf">Persona 2</a>
 
 <a href="">Persona 3</a>
 
