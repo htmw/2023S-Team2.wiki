@@ -126,6 +126,16 @@ back end. Here, we have used the Django framework.
 ## Additional Project Artifacts
 ### Product Personas
 
+<a href="">Persona 1</a>
+
+<a href="">Persona 2</a>
+
+<a href="">Persona 3</a>
+
+<a href="">Persona 4</a>
+
+
+
 
 ### Sprint 2
 ### Sprint 3
