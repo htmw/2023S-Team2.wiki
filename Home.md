@@ -118,11 +118,9 @@ back end. Here, we have used the Django framework.
  # CS691 Deliverables
  ##  Presentations (Sprint Reviews)
 
-1a) <a href="https://www.youtube.com/watch?v=dJ9B1wh4P10">Watch Deliverable 1 Presentation Video</a>
-  <br> <a href="https://drive.google.com/file/d/1_6UkQJ5xLLY66Eq8-fKErNEI7XKwsxhE/view">Download Deliverable 1 Presentation Video</a>
-  <br>1b) <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pdf">View Deliverable 1 Presentation Slides as PDF</a>
-  <br> <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).key">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-       
+1. <a href="https://www.youtube.com/watch?v=dJ9B1wh4P10">Watch Deliverable 1 Presentation Video</a>
+<br>1a. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pdf">View Deliverable 1 Presentation Slides as PDF</a></br>
+<br>1b. <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).key">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
 ## Sprint Burnout Chart and Complete Tasks
