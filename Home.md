@@ -123,7 +123,7 @@ back end. Here, we have used the Django framework.
 <br>1b. <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).key">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
-<br>1b. <a href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br>1b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 ## Sprint Burnout Chart and Complete Tasks
 
