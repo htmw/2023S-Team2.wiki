@@ -122,14 +122,27 @@ back end. Here, we have used the Django framework.
 <br>1a. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pdf">View Deliverable 1 Presentation Slides as PDF</a></br>
 <br>1b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
+2. <a href="">Watch Deliverable 1 Presentation Video</a>
+<br>2a. <a href="">View Deliverable 2 Presentation Slides as PDF</a></br>
+<br>2b. <a href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+
 
 
 ## Sprint Burnout Chart and Complete Tasks
 
 1.<a href="/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf"> Sprint 1 Completed Tasks</a>
 
+2.<a href=""> Sprint 2 Completed Tasks</a>
+
 ## Team Work Agreement
 <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as PDF</a> **|** <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx">Team Working Agreement as World Document</a>
+
+
+***
+
+## Architecture Diagram
+
+<a href=""> Conceptual Architecture Diagram</a> **|** <a href="">Download User Stories as Excel Workbook</a>
 
 
 ***
@@ -149,9 +162,18 @@ back end. Here, we have used the Django framework.
 ***
 
 
+### User Stories
+
+<a href="">View User Stories Spreadsheet as PDF</a> **|** <a href="">Download User Stories as Excel Workbook</a>
 
 
-### Sprint 2
-### Sprint 3
-### Sprint 4
-### Sprint 5
+## Acceptance Criteria
+
+<a href="">View Acceptance Criteria as PDF</a> **|** <a href="">Download Acceptance Criteria as Excel Workbook</a>
+
+
+## Application Test Cases
+
+<a href="">View Test Cases as PDF</a> **|** <a href="">Download Test Cases as Excel Workbook</a>
+
+
