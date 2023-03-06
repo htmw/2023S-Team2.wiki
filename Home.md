@@ -142,7 +142,7 @@ back end. Here, we have used the Django framework.
 
 ## Architecture Diagram
 
-<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Conceptual%20Architecture%20Diagram%20.pdf"> Conceptual Architecture Diagram</a> **|** <a href="">Download User Stories as Excel Workbook</a>
+<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Conceptual%20Architecture%20Diagram%20.pdf"> Conceptual Architecture Diagram</a> **|** <a href="">Sequence Diagram</a>
 
 
 ***
