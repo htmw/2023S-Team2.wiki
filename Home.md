@@ -169,7 +169,7 @@ back end. Here, we have used the Django framework.
 
 ## Acceptance Criteria
 
-<a href="">View Acceptance Criteria as PDF</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/AC.xlsx">Download Acceptance Criteria as Excel Workbook</a>
+<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/AcceptanceCriteria.pdf">View Acceptance Criteria as PDF</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/AC.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 
 ## Application Test Cases
