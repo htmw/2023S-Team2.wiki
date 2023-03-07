@@ -174,6 +174,6 @@ back end. Here, we have used the Django framework.
 
 ## Application Test Cases
 
-<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Depression%20detection%20application_2234%20(1).pdf">View Test Cases as PDF</a> **|** <a href="">Download Test Cases as Excel Workbook</a>
+<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Depression%20detection%20application_2234%20(1).pdf">View Test Cases as PDF</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/test%20case_1.xlsx">Download Test Cases as Excel Workbook</a>
 
 
