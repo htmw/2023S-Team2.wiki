@@ -164,7 +164,7 @@ back end. Here, we have used the Django framework.
 
 ### User Stories
 
-<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/User_Stories.pdf">View User Stories Spreadsheet as PDF</a> **|** <a href="">Download User Stories as Excel Workbook</a>
+<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/User_Stories.pdf">View User Stories Spreadsheet as PDF</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/User%20Stories%20StressOut.xlsx">Download User Stories as Excel Workbook</a>
 
 
 ## Acceptance Criteria
