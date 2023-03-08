@@ -146,7 +146,7 @@ back end. Here, we have used the Django framework.
 
 ## Architecture Diagram
 
-<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/ConceptualArchitectureDiagram.pdf"> Conceptual Architecture Diagram</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sequentialdiagram.pdf">Sequence Diagram</a>
+<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sequence_Diagram.pdf"> Conceptual Architecture Diagram</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sequentialdiagram.pdf">Sequence Diagram</a>
 
 
 ***
