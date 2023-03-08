@@ -144,7 +144,7 @@ back end. Here, we have used the Django framework.
 
 1.<a href="/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf"> Sprint 1 Retrospective </a>
 
-2.<a href="/htmw/2023S-Team2/blob/main/Documents/sprint%202%20burndown%20chart.pdf"> Sprint 2 Retrospective </a>
+2.<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Retrospective_team_2_Sprint_2.pdf"> Sprint 2 Retrospective </a>
 
 
 
