@@ -142,7 +142,7 @@ Sprint 2. <a href="">Watch Deliverable 2 Presentation Video</a>
 
 ## Retrospectives
 
-1.<a href="[/htmw/2023S-Team2/blob/main/Documents/stressout%20sprint1%20burndown%20chart.pdf](https://github.com/htmw/2023S-Team2/blob/main/Documents/Retrospect%201.pdf)"> Sprint 1 Retrospective </a>
+1.<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Retrospect%201.pdf"> Sprint 1 Retrospective </a>
 
 2.<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Retrospective_team_2_Sprint_2.pdf"> Sprint 2 Retrospective </a>
 
