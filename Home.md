@@ -125,10 +125,11 @@ Sprint 1. <a href="https://www.youtube.com/watch?v=dJ9B1wh4P10">Watch Deliverabl
 
 
 Sprint 2. <a href="https://www.youtube.com/watch?v=5-jjoxT_IsU">Watch Deliverable 2 Presentation Video</a>
-<br>2a. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable_2_Team_2_StressOut.pdf">View Deliverable 2 Presentation Slides as PDF</a></br>
-<br>2b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable_2_Team_2_StressOut.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br>2c. <a href="https://www.figma.com/file/wSnW5nTIH1FmLe4j3Qgw6R/HealthApp-(Community)?node-id=0%3A1&t=7x1MJGDPeqwRsYVt-1">Prototype </a> (TIP - Use the ▶ on the right top to run the prototype app.)
-<br>2d. <a href="https://www.youtube.com/watch?v=mi_JJe4tAgU">Demo Video 1</a>
+<br>2a. <a href="https://github.com/htmw/2023S-Team2/tree/main/Presentation1_Recordings">Download Presentation 2 Video</a>
+<br>2b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable_2_Team_2_StressOut.pdf">View Deliverable 2 Presentation Slides as PDF</a></br>
+<br>2c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable_2_Team_2_StressOut.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br>2d. <a href="https://www.figma.com/file/wSnW5nTIH1FmLe4j3Qgw6R/HealthApp-(Community)?node-id=0%3A1&t=7x1MJGDPeqwRsYVt-1">Prototype </a> (TIP - Use the ▶ on the right top to run the prototype app.)
+<br>2e. <a href="https://www.youtube.com/watch?v=mi_JJe4tAgU">Demo Video 1</a>
 
 
 
