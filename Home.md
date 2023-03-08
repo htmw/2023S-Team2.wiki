@@ -118,13 +118,13 @@ back end. Here, we have used the Django framework.
  # CS691 Deliverables
  ##  Presentations (Sprint Reviews)
 
-1. <a href="https://www.youtube.com/watch?v=dJ9B1wh4P10">Watch Deliverable 1 Presentation Video</a>
+Sprint 1. <a href="https://www.youtube.com/watch?v=dJ9B1wh4P10">Watch Deliverable 1 Presentation Video</a>
 <br>1a. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pdf">View Deliverable 1 Presentation Slides as PDF</a></br>
 <br>1b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br>1c. <a href="https://github.com/htmw/2023S-Team2/tree/main/Presentation1_Recordings">Download Presentation 1 Video</a>
 
 
-2. <a href="">Watch Deliverable 2 Presentation Video</a>
+Sprint 2. <a href="">Watch Deliverable 2 Presentation Video</a>
 <br>2a. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Delivereable_2_Team_2_StressOut.pdf">View Deliverable 2 Presentation Slides as PDF</a></br>
 <br>2b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable_2_Team_2_StressOut.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br>2c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/LiveDemoVideo.mp4">Demo Video 1</a>
