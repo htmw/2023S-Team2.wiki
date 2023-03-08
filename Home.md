@@ -124,7 +124,7 @@ back end. Here, we have used the Django framework.
 <br>1c. <a href="https://github.com/htmw/2023S-Team2/tree/main/Presentation1_Recordings">Download Presentation 1 Video</a>
 
 
-2. <a href="">Watch Deliverable 1 Presentation Video</a>
+2. <a href="">Watch Deliverable 2 Presentation Video</a>
 <br>2a. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Team2_Stressoutapp_Deliverable_2.pdf">View Deliverable 2 Presentation Slides as PDF</a></br>
 <br>2b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Team2_Stressoutapp_Deliverable_2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br>2c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/LiveDemoVideo.mp4">Demo Video 1</a>
