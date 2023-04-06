@@ -133,6 +133,13 @@ Sprint 2. <a href="https://www.youtube.com/watch?v=5-jjoxT_IsU">Watch Deliverabl
 <br>2e. <a href="https://www.youtube.com/watch?v=mi_JJe4tAgU">Demo Video 1</a>
 
 
+Sprint 3. <a href="">Watch Deliverable 3 Presentation Video</a>
+<br>3a. <a href="">Download Presentation 3 Video</a>
+<br>3b. <a href="">View Deliverable 3 Presentation Slides as PDF</a></br>
+<br>3c. <a href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br>3d. <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">View Technical Paper as PDF(https://github.com/htmw/CS691-Wiki-Templates/blob/main)</a> **|** <a href="">Download Technical Paper as Word Document(https://github.com/htmw/CS691-Wiki-Templates/blob/main)</a>
+<br>3e. <a href="">Demo Video 1</a>
+
 
 
 ## Sprint Burnout Chart and Complete Tasks
