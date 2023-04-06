@@ -137,7 +137,7 @@ Sprint 3. <a href="">Watch Deliverable 3 Presentation Video</a>
 <br>3a. <a href="">Download Presentation 3 Video</a>
 <br>3b. <a href="">View Deliverable 3 Presentation Slides as PDF</a></br>
 <br>3c. <a href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br>3d. <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">View Technical Paper as PDF(https://github.com/htmw/CS691-Wiki-Templates/blob/main)</a> **|** <a href="">Download Technical Paper as Word Document(https://github.com/htmw/CS691-Wiki-Templates/blob/main)</a>
+<br>3d. <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">View Technical Paper as PDF("")</a> **|** <a href="">Download Technical Paper as Word Document("")</a>
 <br>3e. <a href="">Demo Video 1</a>
 
 
@@ -148,6 +148,8 @@ Sprint 3. <a href="">Watch Deliverable 3 Presentation Video</a>
 
 2.<a href="/htmw/2023S-Team2/blob/main/Documents/sprint%202%20burndown%20chart.pdf"> Sprint 2 Completed Tasks</a>
 
+3.<a href=""> Sprint 3 Completed Tasks</a>
+
 
 
 ## Retrospectives
@@ -156,6 +158,7 @@ Sprint 3. <a href="">Watch Deliverable 3 Presentation Video</a>
 
 2.<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Retrospective_team_2_Sprint_2.pdf"> Sprint 2 Retrospective </a>
 
+3.<a href=""> Sprint 3 Retrospective </a>
 
 
 ## Team Work Agreement
