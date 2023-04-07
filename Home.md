@@ -148,7 +148,7 @@ Sprint 3. <a href="">Watch Deliverable 3 Presentation Video</a>
 
 2.<a href="/htmw/2023S-Team2/blob/main/Documents/sprint%202%20burndown%20chart.pdf"> Sprint 2 Completed Tasks</a>
 
-3.<a href=""> Sprint 3 Completed Tasks</a>
+3.<a href="/htmw/2023S-Team2/blob/main/Documents/Sprint%203%20Burndown%20Chart.pdf"> Sprint 3 Completed Tasks</a>
 
 
 
