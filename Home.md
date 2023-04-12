@@ -133,12 +133,12 @@ Sprint 2. <a href="https://www.youtube.com/watch?v=5-jjoxT_IsU">Watch Deliverabl
 <br>2e. <a href="https://www.youtube.com/watch?v=mi_JJe4tAgU">Demo Video 1</a>
 
 
-Sprint 3. <a href="">Watch Deliverable 3 Presentation Video</a>
+Sprint 3. <a href="https://www.youtube.com/watch?v=aSTEzLwKxP0">Watch Deliverable 3 Presentation Video</a>
 <br>3a. <a href="">Download Presentation 3 Video</a>
 <br>3b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable%203_Final.pdf">View Deliverable 3 Presentation Slides as PDF</a></br>
 <br>3c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable%203_Final.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br>3d. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/StressOut_Technical_Paper.pdf">View Technical Paper as PDF </a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/StressOut_Technical_Paper.docx">Download Technical Paper as Word Document</a>
-<br>3e. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/demo-2.mp4">Demo Video 2</a>
+<br>3e. <a href="https://www.youtube.com/watch?v=3VUbZHbxGiw">Demo Video 2</a>
 
 
 
