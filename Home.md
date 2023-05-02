@@ -131,6 +131,10 @@ back end. Here, we have used the Django framework.
    ### Stress-Out Technical Paper
    <a href="">View Technical Paper as PDF</a>
 <br><a href="">Download Technical Paper as Word Document</a>
+
+   ### Source Code
+  <a href="https://github.com/htmw/2023S-Team2/tree/main/StressOut-App-sourcecode">View Source Code for App</a>
+   
  
      
  
@@ -164,7 +168,7 @@ Sprint 4. <a href="">Watch Deliverable 4 Presentation Video</a>
 <br>4a. <a href="">Download Presentation 4 Video</a>
 <br>4b. <a href="">View Deliverable 4 Presentation Slides as PDF</a></br>
 <br>4c. <a href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br>4d. <a href="">MVP Demo Video </a> **|** <a href="">MVP Source Code</a>
+<br>4d. <a href="">MVP Demo Video </a> **|** <a href="https://github.com/htmw/2023S-Team2/tree/main/StressOut-App-sourcecode">MVP Source Code</a>
 
 
 
