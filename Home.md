@@ -115,8 +115,11 @@ back end. Here, we have used the Django framework.
 
 ***
 # Stress-Out Final Application Artifacts
-
 ***
+## Final MVP Demo
+ <a href="">Watch MVP Video</a>
+<br>1a. <a href="">Download MVP Video</a>
+
  
 
  # CS691 Deliverables
