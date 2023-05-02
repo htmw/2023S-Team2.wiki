@@ -120,6 +120,18 @@ back end. Here, we have used the Django framework.
  <a href="">Watch MVP Video</a>
 <br><a href="">Download MVP Video</a>
 
+## Application Manual
+   ### Installation Manual 
+       <br><a href="">View Installation Manual as PDF</a></br>
+       <br><a href="">Download Installation Manual as Word Document</a></br>
+   ### API Documentation 
+       <br><a href="">View API Documentation as PDF</a></br>
+       <br><a href="">Download API Documentation as Word Document</a></br>
+   ### Stress-Out Technical Paper
+       <br><a href="">View Technical Paper as PDF</a></br>
+       <br><a href="">Download Technical Paper as Word Document</a></br>
+ 
+     
  
 
  # CS691 Deliverables
