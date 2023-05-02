@@ -164,7 +164,7 @@ Sprint 4. <a href="">Watch Deliverable 4 Presentation Video</a>
 <br>4a. <a href="">Download Presentation 4 Video</a>
 <br>4b. <a href="">View Deliverable 4 Presentation Slides as PDF</a></br>
 <br>4c. <a href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br>4d. <a href="">Demo Video 2</a> **|** <a href="">Source Code</a>
+<br>4d. <a href="">MVP Demo Video </a> **|** <a href="">MVP Source Code</a>
 
 
 
