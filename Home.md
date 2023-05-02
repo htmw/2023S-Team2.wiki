@@ -118,7 +118,7 @@ back end. Here, we have used the Django framework.
 ***
 ## Final MVP Demo
  <a href="">Watch MVP Video</a>
-<br>1a. <a href="">Download MVP Video</a>
+<br><a href="">Download MVP Video</a>
 
  
 
