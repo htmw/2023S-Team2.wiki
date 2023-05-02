@@ -122,7 +122,7 @@ back end. Here, we have used the Django framework.
 
 ## Application Manual
    ### Installation Manual 
-       <br><a href="">View Installation Manual as PDF</a></br>
+       <a href="">View Installation Manual as PDF</a>
        <br><a href="">Download Installation Manual as Word Document</a></br>
    ### API Documentation 
        <br><a href="">View API Documentation as PDF</a></br>
