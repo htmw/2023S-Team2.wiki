@@ -204,7 +204,7 @@ Sprint 4. <a href="">Watch Deliverable 4 Presentation Video</a>
 
 ## Architecture Diagram
 
-<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/diagramarchitecture.pdf"> Conceptual Architecture Diagram</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sequence_Diagram.pdf">Sequence Diagram</a>**|** <a href="">Class Diagram(UML Diagram)</a>**|** <a href="">Use Cass Diagram</a>
+<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/diagramarchitecture.pdf"> Conceptual Architecture Diagram</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sequence_Diagram.pdf">Sequence Diagram</a>**|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/UML_diagram.drawio.pdf">Class Diagram(UML Diagram)</a>**|** <a href="">Use Cass Diagram</a>
 
 
 ***
