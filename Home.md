@@ -123,13 +123,13 @@ back end. Here, we have used the Django framework.
 ## Application Manual
    ### Installation Manual 
        <a href="">View Installation Manual as PDF</a>
-       <br><a href="">Download Installation Manual as Word Document</a>
+       <a href="">Download Installation Manual as Word Document</a>
    ### API Documentation 
-       <br><a href="">View API Documentation as PDF</a></br>
-       <br><a href="">Download API Documentation as Word Document</a></br>
+       <a href="">View API Documentation as PDF</a>
+       <a href="">Download API Documentation as Word Document</a>
    ### Stress-Out Technical Paper
-       <br><a href="">View Technical Paper as PDF</a></br>
-       <br><a href="">Download Technical Paper as Word Document</a></br>
+       <a href="">View Technical Paper as PDF</a>
+       <a href="">Download Technical Paper as Word Document</a>
  
      
  
