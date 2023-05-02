@@ -114,6 +114,10 @@ back end. Here, we have used the Django framework.
 <br><br><br><br>
 
 ***
+# Stress-Out Final Application Artifacts
+
+***
+ 
 
  # CS691 Deliverables
  ##  Presentations (Sprint Reviews)
