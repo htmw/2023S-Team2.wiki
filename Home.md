@@ -118,7 +118,7 @@ back end. Here, we have used the Django framework.
 ***
 ## Final MVP Demo
  <a href="">Watch MVP Video</a>
-<br><a href="">Download MVP Video</a>
+<br><a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/MVP_Demo_omkar.mp4">Download MVP Video</a>
 
 ## Application Manual
    ### Installation Manual 
@@ -129,8 +129,8 @@ back end. Here, we have used the Django framework.
   <a href="">View API Documentation as PDF</a>
 <br><a href="">Download API Documentation as Word Document</a>
    ### Stress-Out Technical Paper
-   <a href="">View Technical Paper as PDF</a>
-<br><a href="">Download Technical Paper as Word Document</a>
+   <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/StressOut_Technical_Paper_Deliverable_4.pdf">View Technical Paper as PDF</a>
+<br><a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/StressOut_Technical_Paper_Deliverable_4.docx">Download Technical Paper as Word Document</a>
 
    ### Source Code
   <a href="https://github.com/htmw/2023S-Team2/tree/main/StressOut-App-sourcecode">View Source Code for App</a>
@@ -166,8 +166,8 @@ Sprint 3. <a href="https://www.youtube.com/watch?v=aSTEzLwKxP0">Watch Deliverabl
 
 Sprint 4. <a href="">Watch Deliverable 4 Presentation Video</a>
 <br>4a. <a href="">Download Presentation 4 Video</a>
-<br>4b. <a href="">View Deliverable 4 Presentation Slides as PDF</a></br>
-<br>4c. <a href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br>4b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/Deliverable%204_Final%205.3.pdf">View Deliverable 4 Presentation Slides as PDF</a></br>
+<br>4c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/Deliverable%204_Final%205.3.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br>4d. <a href="">MVP Demo Video </a> **|** <a href="https://github.com/htmw/2023S-Team2/tree/main/StressOut-App-sourcecode">MVP Source Code</a>
 
 
@@ -192,7 +192,7 @@ Sprint 4. <a href="">Watch Deliverable 4 Presentation Video</a>
 
 3.<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Retrospect3.pdf"> Sprint 3 Retrospective </a>
 
-4.<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Retrospect3.pdf"> Sprint 4 Retrospective </a>
+4.<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/Retrospective_Sprint_4.pdf"> Sprint 4 Retrospective </a>
 
 
 ## Team Work Agreement
@@ -204,7 +204,7 @@ Sprint 4. <a href="">Watch Deliverable 4 Presentation Video</a>
 
 ## Architecture Diagram
 
-<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/diagramarchitecture.pdf"> Conceptual Architecture Diagram</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sequence_Diagram.pdf">Sequence Diagram</a>**|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/UML_diagram.drawio.pdf">Class Diagram(UML Diagram)</a>**|** <a href="">Use Cass Diagram</a>
+<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/diagramarchitecture.pdf"> Conceptual Architecture Diagram</a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sequence_Diagram.pdf">Sequence Diagram</a>**|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/UML_diagram.drawio.pdf">Class Diagram(UML Diagram)</a>
 
 
 ***
