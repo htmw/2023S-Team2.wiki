@@ -117,7 +117,7 @@ back end. Here, we have used the Django framework.
 # Stress-Out Final Application Artifacts
 ***
 ## Final MVP Demo
- <a href="">Watch MVP Video</a>
+ <a href="https://www.youtube.com/watch?v=qjZuoQG_Cdg&t=1s">Watch MVP Video</a>
 <br><a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/MVP_Demo_omkar.mp4">Download MVP Video</a>
 
 ## Application Manual
@@ -168,7 +168,7 @@ Sprint 4. <a href="https://www.youtube.com/watch?v=6RXqUKryegI">Watch Deliverabl
 <br>4a. <a href="">Download Presentation 4 Video</a>
 <br>4b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/Deliverable%204_Final%205.3.pdf">View Deliverable 4 Presentation Slides as PDF</a></br>
 <br>4c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/Deliverable%204_Final%205.3.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br>4d. <a href="">MVP Demo Video </a> **|** <a href="https://github.com/htmw/2023S-Team2/tree/main/StressOut-App-sourcecode">MVP Source Code</a>
+<br>4d. <a href="https://www.youtube.com/watch?v=qjZuoQG_Cdg&t=1s">MVP Demo Video </a> **|** <a href="https://github.com/htmw/2023S-Team2/tree/main/StressOut-App-sourcecode">MVP Source Code</a>
 
 
 
