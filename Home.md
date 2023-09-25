@@ -139,7 +139,7 @@ back end. Here, we have used the Django framework.
      
  
 
- # CS691 Deliverables  (Spring 2023)
+ # CS691 Deliverables (Spring 2023)
  ##  Presentations (Sprint Reviews)
 
 Sprint 1. <a href="https://www.youtube.com/watch?v=dJ9B1wh4P10">Watch Deliverable 1 Presentation Video</a>
