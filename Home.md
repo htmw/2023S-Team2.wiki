@@ -139,7 +139,7 @@ back end. Here, we have used the Django framework.
      
  
 
- # CS691 Deliverables
+ # CS691 Deliverables (Spring-2023)
  ##  Presentations (Sprint Reviews)
 
 Sprint 1. <a href="https://www.youtube.com/watch?v=dJ9B1wh4P10">Watch Deliverable 1 Presentation Video</a>
@@ -194,6 +194,19 @@ Sprint 4. <a href="https://www.youtube.com/watch?v=6RXqUKryegI">Watch Deliverabl
 
 4.<a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/Retrospective_Sprint_4.pdf"> Sprint 4 Retrospective </a>
 
+
+***
+
+ # CS692 Deliverables (Fall-2023)
+
+***
+
+ ##  Presentations (Sprint Reviews)
+
+Sprint 5. <a href="https://www.youtube.com/watch?v=dJ9B1wh4P10">Watch Deliverable 1 Presentation Video</a>
+<br>5a. <a href="https://github.com/htmw/2023S-Team2/tree/main/Presentation1_Recordings">Download Presentation 1 Video</a>
+<br>5b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pdf">View Deliverable 1 Presentation Slides as PDF</a></br>
+<br>5c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 ## Team Work Agreement
 <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as PDF</a> **|** <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx">Team Working Agreement as World Document</a>
