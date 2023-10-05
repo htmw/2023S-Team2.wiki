@@ -208,7 +208,7 @@ Sprint 5. <a href="https://www.youtube.com/watch?v=AizsG5JRGKE&t=659s">Watch Del
 <br>5b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint5/Deliverable5_Final.pdf">View Deliverable 5 Presentation Slides as PDF</a></br>
 <br>5c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint5/Deliverable5_Final%20(wecompress.com).pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 <br>5d. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/StressOut_Technical_Paper.pdf">View Technical Paper as PDF </a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/StressOut_Technical_Paper.docx">Download Technical Paper as Word Document</a>
-<br>5e. <a href="https://www.youtube.com/watch?v=3ru6LiRrO9M&t=6s">MVP Demo Video </a> **|** <a href="Documents/stree-out">MVP Source Code</a>
+<br>5e. <a href="https://www.youtube.com/watch?v=3ru6LiRrO9M&t=6s">Live Demo Video </a> **|** <a href="Documents/stree-out">Source Code</a>
 
 
 
