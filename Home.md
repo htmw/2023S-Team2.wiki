@@ -207,7 +207,7 @@ Sprint 5. <a href="https://www.youtube.com/watch?v=AizsG5JRGKE&t=659s">Watch Del
 <br>5a. <a href="https://github.com/htmw/2023S-Team2/tree/main/Documents/Sprint5">Download Presentation 5 Video</a>
 <br>5b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pdf">View Deliverable 1 Presentation Slides as PDF</a></br>
 <br>5c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Deliverable1_CS691%20(F).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br>5d. <a href="https://www.youtube.com/watch?v=3ru6LiRrO9M&t=6s">MVP Demo Video </a> **|** <a href="https://github.com/htmw/2023S-Team2/tree/main/StressOut-App-sourcecode">MVP Source Code</a>
+<br>5d. <a href="https://www.youtube.com/watch?v=3ru6LiRrO9M&t=6s">MVP Demo Video </a> **|** <a href="Documents/stree-out">MVP Source Code</a>
 
 
 ## Team Work Agreement
