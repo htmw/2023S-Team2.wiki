@@ -126,7 +126,7 @@ back end. Here, we have used the Django framework.
 <br><a href="/htmw/2023S-Team2/blob/main/Documents/Installation%20Manual.docx">Download Installation Manual as Word Document</a>
 
    ### API Documentation 
-  <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint5/API%20overview%20sprint5.docx">View API Documentation as PDF</a>
+  <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint5/API_Overview_Sprint_5.pdf">View API Documentation as PDF</a>
 <br><a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint5/API%20overview%20sprint5.docx">Download API Documentation as Word Document</a>
    ### Stress-Out Technical Paper
    <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/sprint%204/StressOut_Technical_Paper_Deliverable_4.pdf">View Technical Paper as PDF</a>
