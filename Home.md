@@ -212,7 +212,7 @@ Sprint 5. <a href="https://www.youtube.com/watch?v=AizsG5JRGKE&t=659s">Watch Del
 
 
 Sprint 6. <a href="https://www.youtube.com/watch?v=_eeo1y46EH8">Watch Deliverable 6 Presentation Video</a>
-<br>6a. <a href="https://github.com/htmw/2023S-Team2/tree/main/Documents/Sprint5">Download Presentation 6 Video</a>
+<br>6a. <a href="https://github.com/htmw/2023S-Team2/tree/main/Documents/Sprint6Video">Download Presentation 6 Video</a>
 <br>6b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint_6/Deliverable6_Final.pdf">View Deliverable 6 Presentation Slides as PDF</a></br>
 <br>6c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint_6/Deliverable6_Final-compressed.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 <br>6d. <a href="https://www.youtube.com/watch?v=mhMZaIbSNPQ">Live Demo Video </a> **|** <a href="Documents/stree-out">Source Code</a>
