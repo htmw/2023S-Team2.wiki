@@ -82,6 +82,7 @@ back end. Here, we have used the Django framework.
 </tbody>
 </table>
 
+
 <table align="center" role="table">
 <tbody>
 <tr>
@@ -97,7 +98,7 @@ https://github.com/htmw/2023S-Team2/blob/main/Documents/Logo/Built_with_Firebase
 </tbody>
 </table>
 
-    
+
 
 <table align="center" role="table">
 <tbody><tr>
