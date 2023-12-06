@@ -132,7 +132,7 @@ https://github.com/htmw/2023S-Team2/blob/main/Documents/Logo/Built_with_Firebase
 </td>
 
 <td align="centre" valign="center">
-<a href="https://github.com/"><img src="https://getlogovector.com/wp-content/uploads/2020/07/postman-inc-logo-vector.png" height="100" width="100"></a><br>PostMan <br>
+<a href="https://learning.postman.com/docs/introduction/overview/"><img src="https://getlogovector.com/wp-content/uploads/2020/07/postman-inc-logo-vector.png" height="100" width="100"></a><br>PostMan <br>
 </td>
 
 </tr>
