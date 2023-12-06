@@ -107,7 +107,7 @@ https://github.com/htmw/2023S-Team2/blob/main/Documents/Logo/Built_with_Firebase
 <a href="https://render.com/docs" rel="nofollow"><img src="https://images.crunchbase.com/image/upload/c_lpad,h_256,w_256,f_auto,q_auto:eco,dpr_1/dwmk8tnkkelvtdeec7tf" height="100" width="100"></a><br>Render Cloud Hosting <br>
 </td>
     <td align="center" valign="center">
-<a href="https://slack.com/](https://fastapi.tiangolo.com/" rel="nofollow"><img src="https://upload.wikimedia.org/wikiversity/en/thumb/8/8c/FastAPI_logo.png/640px-FastAPI_logo.png" height="100" width="100"></a><br>Fast API <br>
+<a href="https://fastapi.tiangolo.com/" rel="nofollow"><img src="https://upload.wikimedia.org/wikiversity/en/thumb/8/8c/FastAPI_logo.png/640px-FastAPI_logo.png" height="100" width="100"></a><br>Fast API <br>
 </td>
 
 
