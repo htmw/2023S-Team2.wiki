@@ -76,7 +76,7 @@ back end. Here, we have used the Django framework.
 </td>
 
 <td>
-<a href="https://en.wikipedia.org/wiki/CSS" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/css.jpg" height="100" width="100"></a><br>CSS<br>
+<a href="https://en.wikipedia.org/wiki/CSS" rel="nofollow"><img src=" " height="100" width="100"></a><br>CSS<br>
 </td>
 </tr>
 </tbody>
