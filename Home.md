@@ -82,7 +82,6 @@ back end. Here, we have used the Django framework.
 </tbody>
 </table>
 
-
 <table align="center" role="table">
 <tbody>
 <tr>
@@ -99,6 +98,24 @@ https://github.com/htmw/2023S-Team2/blob/main/Documents/Logo/Built_with_Firebase
 </table>
 
 
+
+<table align="center" role="table">
+<tbody><tr>
+</tr></tbody><caption><h2><a id="user-content-tools" class="anchor" aria-hidden="true" href="#tools"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>API and Cloud Hosting</h2></caption>
+    <tbody><tr>
+    <td align="center" valign="center">
+<a href="https://render.com/docs" rel="nofollow"><img src="https://images.crunchbase.com/image/upload/c_lpad,h_256,w_256,f_auto,q_auto:eco,dpr_1/dwmk8tnkkelvtdeec7tf" height="100" width="100"></a><br>Render Cloud Hosting <br>
+</td>
+    <td align="center" valign="center">
+<a href="https://slack.com/](https://fastapi.tiangolo.com/" rel="nofollow"><img src="https://upload.wikimedia.org/wikiversity/en/thumb/8/8c/FastAPI_logo.png/640px-FastAPI_logo.png" height="100" width="100"></a><br>Fast API <br>
+</td>
+
+
+
+
+</tr>
+</tbody></table>
+    
 
 <table align="center" role="table">
 <tbody><tr>
