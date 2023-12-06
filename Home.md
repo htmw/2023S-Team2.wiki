@@ -74,11 +74,11 @@ back end. Here, we have used the Django framework.
     <td>
 <a href="https://en.wikipedia.org/wiki/CSS" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/css.jpg" height="100" width="100"></a><br>CSS<br>
 </td>
-
 <td>
-<a href="https://en.wikipedia.org/wiki/CSS" rel="nofollow"><img src="Documents/Logo/2560px-Node.js_logo.svg.png " height="100" width="100"></a><br>CSS<br>
+<a href="https://nodejs.org/docs/latest/api/" rel="nofollow"><img src="https://github.com/bablubambal/All_logo_and_pictures/blob/main/frameworks/nodejs.svg" height="100" width="100"></a><br>Node.js<br>
 </td>
-</tr>
+
+
 </tbody>
 </table>
 
