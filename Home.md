@@ -86,9 +86,7 @@ back end. Here, we have used the Django framework.
 <a href="https://www.firebase.com/" rel="nofollow"><img src="
 https://github.com/htmw/2023S-Team2/blob/main/Documents/Logo/Built_with_Firebase_Logo_Dark.svg" height="100" width="100"></a><br>Firebase DB<br>
 </td>
-    <td align="left" valign="left">
-<a href="https://www.mysql.com/" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/mysql.jpg" height="100" width="100"></a><br>MySQL<br>
-</td>
+    
     
 </td>
 </tr>
