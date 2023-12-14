@@ -247,6 +247,14 @@ Sprint 6. <a href="https://www.youtube.com/watch?v=_eeo1y46EH8">Watch Deliverabl
 
 
 
+Sprint 7. <a href="https://www.youtube.com/watch?v=_eeo1y46EH8">Watch Deliverable 7 Presentation Video</a>
+<br>7a. <a href="https://github.com/htmw/2023S-Team2/tree/main/Documents/Sprint6Video">Download Presentation 7 Video</a>
+<br>7b. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint_6/Deliverable6_Final.pdf">View Deliverable 7 Presentation Slides as PDF</a></br>
+<br>7c. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint_6/Deliverable6_Final-compressed.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+<br>7d. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint_6/Deployment_Manual_final.pdf">View Deployment Manual as PDF </a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/Sprint_6/Deployment_Manual_final.docx">Download Deployment Manual as Word Document</a>
+<br>7e. <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/StressOut_Technical_Paper.pdf">View Technical Paper as PDF </a> **|** <a href="https://github.com/htmw/2023S-Team2/blob/main/Documents/StressOut_Technical_Paper.docx">Download Technical Paper as Word Document</a>
+<br>7f. <a href="https://www.youtube.com/watch?v=mhMZaIbSNPQ">Live Demo Video </a> **|** <a href="Documents/stree-out">Source Code</a>
+
 
 ## Team Work Agreement
 <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.pdf">Team Working Agreement as PDF</a> **|** <a href="/htmw/2023S-Team2/blob/main/Documents/Team%20Agreement.docx">Team Working Agreement as World Document</a>
